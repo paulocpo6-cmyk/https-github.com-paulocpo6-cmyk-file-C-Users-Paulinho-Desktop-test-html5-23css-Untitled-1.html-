@@ -1,0 +1,7 @@
+echo "# https-github.com-paulocpo6-arquivo-cmyk-C-Usuários-Paulinho-Teste-Desktop-html5-23css-Sem-título-1.html-" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/paulocpo6-cmyk/https-github.com-paulocpo6-arquivo-cmyk-C-Usuários-Paulinho-Teste-Desktop-html5-23css-Sem-título-1.html-.git
+ git push -u origem principal
